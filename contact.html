@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaStudio | Contact</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="page-contact">
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">NexaStudio</div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-hexagon"></i></span>
+        <span class="logo-text">NexaStudio</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-glass btn-sm" onclick="window.location.href='contact.html'">Get Started</button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="bg-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+    <div class="page-hero-content reveal-up">
+      <span class="section-tag">Get In Touch</span>
+      <h1>Let's <span class="gradient-text">Connect</span></h1>
+      <p>Have a project in mind? We'd love to hear about it. Let's create something amazing together.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section section-pad">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal-left">
+          <h2>Start a <span class="gradient-text">Conversation</span></h2>
+          <p>Whether you have a project brief ready or just an idea, we're here to help you bring it to life. Reach out and let's talk.</p>
+
+          <div class="contact-cards">
+            <div class="contact-info-card glass-card">
+              <div class="ci-icon neon-purple"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email Us</strong>
+                <a href="mailto:hello@nexastudio.com">hello@nexastudio.com</a>
+              </div>
+            </div>
+            <div class="contact-info-card glass-card">
+              <div class="ci-icon neon-blue"><i class="fas fa-phone"></i></div>
+              <div>
+                <strong>Call Us</strong>
+                <a href="tel:+15551234567">+1 (555) 123-4567</a>
+              </div>
+            </div>
+            <div class="contact-info-card glass-card">
+              <div class="ci-icon neon-pink"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <strong>Visit Us</strong>
+                <span>123 Design St, San Francisco, CA 94102</span>
+              </div>
+            </div>
+            <div class="contact-info-card glass-card">
+              <div class="ci-icon neon-green"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>Working Hours</strong>
+                <span>Mon–Fri: 9AM – 6PM PST</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="social-link" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+              <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap reveal-right">
+          <div class="contact-form-card glass-card">
+            <h3>Send a Message</h3>
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name</label>
+                  <div class="input-wrap">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="firstName" name="firstName" placeholder="John" required />
+                  </div>
+                  <span class="form-error" id="firstNameError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name</label>
+                  <div class="input-wrap">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="lastName" name="lastName" placeholder="Doe" required />
+                  </div>
+                  <span class="form-error" id="lastNameError"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <div class="input-wrap">
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" id="email" name="email" placeholder="john@example.com" required />
+                </div>
+                <span class="form-error" id="emailError"></span>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number (Optional)</label>
+                <div class="input-wrap">
+                  <i class="fas fa-phone"></i>
+                  <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="service">Service Interested In</label>
+                <div class="input-wrap select-wrap">
+                  <i class="fas fa-briefcase"></i>
+                  <select id="service" name="service" required>
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="web">Web Development</option>
+                    <option value="design">UI/UX Design</option>
+                    <option value="branding">Branding</option>
+                    <option value="cloud">Cloud & DevOps</option>
+                    <option value="ai">AI Solutions</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <i class="fas fa-chevron-down select-arrow"></i>
+                </div>
+                <span class="form-error" id="serviceError"></span>
+              </div>
+              <div class="form-group">
+                <label for="budget">Project Budget</label>
+                <div class="input-wrap select-wrap">
+                  <i class="fas fa-dollar-sign"></i>
+                  <select id="budget" name="budget">
+                    <option value="" disabled selected>Select budget range</option>
+                    <option value="under5k">Under $5,000</option>
+                    <option value="5k-15k">$5,000 – $15,000</option>
+                    <option value="15k-50k">$15,000 – $50,000</option>
+                    <option value="50k+">$50,000+</option>
+                  </select>
+                  <i class="fas fa-chevron-down select-arrow"></i>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message">Your Message</label>
+                <div class="input-wrap textarea-wrap">
+                  <i class="fas fa-message"></i>
+                  <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                </div>
+                <span class="form-error" id="messageError"></span>
+              </div>
+              <button type="submit" class="btn-primary btn-glow btn-full" id="submitBtn">
+                <span>Send Message</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Find Us</span>
+        <h2 class="section-title">Our <span class="gradient-text">Location</span></h2>
+      </div>
+      <div class="map-wrap glass-card reveal-up">
+        <div class="map-placeholder">
+          <div class="map-pin-anim">
+            <div class="map-pin-ring"></div>
+            <div class="map-pin-dot"><i class="fas fa-location-dot"></i></div>
+          </div>
+          <div class="map-info">
+            <h4>NexaStudio HQ</h4>
+            <p>123 Design Street, San Francisco, CA 94102</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn-glass btn-sm">
+              Open in Maps <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+          <div class="map-grid-lines"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Modal -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal glass-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal"><i class="fas fa-times"></i></button>
+      <div class="modal-icon neon-green"><i class="fas fa-check-circle"></i></div>
+      <h3>Message Sent!</h3>
+      <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
+      <button class="btn-primary btn-glow" id="modalOk">Awesome, Thanks!</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-bg-blob"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="logo-icon"><i class="fas fa-hexagon"></i></span>
+            <span class="logo-text">NexaStudio</span>
+          </a>
+          <p>Crafting premium digital experiences that push the boundaries of design and technology.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Branding</a></li>
+            <li><a href="services.html">Cloud & DevOps</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@nexastudio.com"><i class="fas fa-envelope"></i> hello@nexastudio.com</a></li>
+            <li><a href="tel:+15551234567"><i class="fas fa-phone"></i> +1 (555) 123-4567</a></li>
+            <li><a href="#"><i class="fas fa-location-dot"></i> San Francisco, CA</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 NexaStudio. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/global.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
