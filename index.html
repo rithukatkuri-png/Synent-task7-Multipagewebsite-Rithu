@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaStudio | Home</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="page-home">
+
+  <!-- Custom Cursor -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">NexaStudio</div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-hexagon"></i></span>
+        <span class="logo-text">NexaStudio</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-glass btn-sm" onclick="window.location.href='contact.html'">Get Started</button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="bg-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        <span>Available for new projects</span>
+      </div>
+      <h1 class="hero-title reveal-up">
+        We Build <span class="gradient-text">Digital</span><br />
+        Experiences That <span class="gradient-text">Matter</span>
+      </h1>
+      <p class="hero-subtitle reveal-up">
+        Premium design studio crafting futuristic web experiences, brand identities, and digital products that push boundaries.
+      </p>
+      <div class="hero-cta reveal-up">
+        <a href="services.html" class="btn-primary btn-glow">
+          <span>Explore Services</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="about.html" class="btn-glass">
+          <span>Our Story</span>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-float glass-card">
+        <div class="float-icon"><i class="fas fa-rocket"></i></div>
+        <div class="float-text">
+          <strong>Launch Ready</strong>
+          <span>Deployed in 48hrs</span>
+        </div>
+      </div>
+      <div class="hero-card-float glass-card float-2">
+        <div class="float-icon neon-green"><i class="fas fa-chart-line"></i></div>
+        <div class="float-text">
+          <strong>+240% Growth</strong>
+          <span>Average client ROI</span>
+        </div>
+      </div>
+      <div class="hero-orb">
+        <div class="orb-ring ring-1"></div>
+        <div class="orb-ring ring-2"></div>
+        <div class="orb-ring ring-3"></div>
+        <div class="orb-core">
+          <i class="fas fa-code"></i>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features section-pad" id="features">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Crafted with <span class="gradient-text">Excellence</span></h2>
+        <p class="section-subtitle">We combine cutting-edge technology with stunning design to deliver digital products that stand out.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card glass-card reveal-up" data-tilt>
+          <div class="feature-icon neon-purple"><i class="fas fa-bolt"></i></div>
+          <h3>Lightning Fast</h3>
+          <p>Optimized performance with sub-second load times and smooth 60fps animations across all devices.</p>
+          <div class="card-glow"></div>
+        </div>
+        <div class="feature-card glass-card reveal-up" data-tilt>
+          <div class="feature-icon neon-blue"><i class="fas fa-shield-halved"></i></div>
+          <h3>Secure by Design</h3>
+          <p>Enterprise-grade security baked in from the ground up. Your data and users are always protected.</p>
+          <div class="card-glow"></div>
+        </div>
+        <div class="feature-card glass-card reveal-up" data-tilt>
+          <div class="feature-icon neon-pink"><i class="fas fa-palette"></i></div>
+          <h3>Creative Design</h3>
+          <p>Stunning visuals crafted with precision that captivate your audience and elevate your brand.</p>
+          <div class="card-glow"></div>
+        </div>
+        <div class="feature-card glass-card reveal-up" data-tilt>
+          <div class="feature-icon neon-green"><i class="fas fa-mobile-screen"></i></div>
+          <h3>Fully Responsive</h3>
+          <p>Flawless experience on every screen size — from wearables to ultra-wide monitors.</p>
+          <div class="card-glow"></div>
+        </div>
+        <div class="feature-card glass-card reveal-up" data-tilt>
+          <div class="feature-icon neon-cyan"><i class="fas fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Dedicated support team available around the clock to ensure your product runs flawlessly.</p>
+          <div class="card-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+  <section class="services-preview section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+        <p class="section-subtitle">From concept to launch, we handle every aspect of your digital presence.</p>
+      </div>
+      <div class="services-preview-grid">
+        <div class="service-preview-card glass-card reveal-left">
+          <div class="sp-number">01</div>
+          <div class="sp-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Web Development</h3>
+          <p>Custom websites and web applications built with modern frameworks and best practices.</p>
+          <a href="services.html" class="sp-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-preview-card glass-card reveal-up">
+          <div class="sp-number">02</div>
+          <div class="sp-icon"><i class="fas fa-pen-nib"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>User-centered design that balances aesthetics with functionality and usability.</p>
+          <a href="services.html" class="sp-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-preview-card glass-card reveal-right">
+          <div class="sp-number">03</div>
+          <div class="sp-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>Brand Identity</h3>
+          <p>Comprehensive brand systems that tell your story and create lasting emotional connections.</p>
+          <a href="services.html" class="sp-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="services-cta reveal-up">
+        <a href="services.html" class="btn-primary btn-glow">View All Services <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-bg-blob"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="logo-icon"><i class="fas fa-hexagon"></i></span>
+            <span class="logo-text">NexaStudio</span>
+          </a>
+          <p>Crafting premium digital experiences that push the boundaries of design and technology.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Branding</a></li>
+            <li><a href="services.html">Cloud & DevOps</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@nexastudio.com"><i class="fas fa-envelope"></i> hello@nexastudio.com</a></li>
+            <li><a href="tel:+15551234567"><i class="fas fa-phone"></i> +1 (555) 123-4567</a></li>
+            <li><a href="#"><i class="fas fa-location-dot"></i> San Francisco, CA</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 NexaStudio. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/global.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
