@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaStudio | About</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="page-about">
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">NexaStudio</div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-hexagon"></i></span>
+        <span class="logo-text">NexaStudio</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link active">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-glass btn-sm" onclick="window.location.href='contact.html'">Get Started</button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="bg-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+    <div class="page-hero-content reveal-up">
+      <span class="section-tag">Our Story</span>
+      <h1>About <span class="gradient-text">NexaStudio</span></h1>
+      <p>We are a team of passionate designers and developers building the future of digital experiences.</p>
+    </div>
+  </section>
+
+  <!-- Intro Section -->
+  <section class="about-intro section-pad">
+    <div class="container">
+      <div class="about-intro-grid">
+        <div class="about-intro-text reveal-left">
+          <span class="section-tag">Who We Are</span>
+          <h2 class="section-title">A Studio Built on <span class="gradient-text">Passion</span></h2>
+          <p>Founded in 2016, NexaStudio has grown from a two-person startup into a full-service digital agency with a global client base. We believe that great design is not just about aesthetics — it's about solving real problems and creating meaningful connections between brands and their audiences.</p>
+          <p>Our multidisciplinary team brings together expertise in design, engineering, strategy, and storytelling to deliver holistic digital solutions that drive real results.</p>
+        </div>
+        <div class="about-intro-visual reveal-right">
+          <div class="about-orb-wrap">
+            <div class="about-orb">
+              <div class="orb-ring ring-1"></div>
+              <div class="orb-ring ring-2"></div>
+              <div class="orb-core"><i class="fas fa-star"></i></div>
+            </div>
+            <div class="about-float-card glass-card">
+              <i class="fas fa-award neon-purple"></i>
+              <div>
+                <strong>Award Winning</strong>
+                <span>12 Design Awards</span>
+              </div>
+            </div>
+            <div class="about-float-card glass-card float-b">
+              <i class="fas fa-users neon-blue"></i>
+              <div>
+                <strong>Global Team</strong>
+                <span>25+ Countries</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="mission-vision section-pad">
+    <div class="container">
+      <div class="mv-grid">
+        <div class="mv-card glass-card reveal-left">
+          <div class="mv-icon neon-purple"><i class="fas fa-bullseye"></i></div>
+          <h3>Our Mission</h3>
+          <p>To empower businesses of all sizes with world-class digital experiences that drive growth, inspire loyalty, and create lasting impact in an ever-evolving digital landscape.</p>
+        </div>
+        <div class="mv-card glass-card reveal-up">
+          <div class="mv-icon neon-blue"><i class="fas fa-eye"></i></div>
+          <h3>Our Vision</h3>
+          <p>To be the most trusted creative technology partner for forward-thinking brands globally — known for innovation, quality, and the transformative power of great design.</p>
+        </div>
+        <div class="mv-card glass-card reveal-right">
+          <div class="mv-icon neon-pink"><i class="fas fa-heart"></i></div>
+          <h3>Our Values</h3>
+          <p>Creativity, integrity, collaboration, and excellence. We hold ourselves to the highest standards in everything we do, from the first pixel to the final deployment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-bg-blob"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="logo-icon"><i class="fas fa-hexagon"></i></span>
+            <span class="logo-text">NexaStudio</span>
+          </a>
+          <p>Crafting premium digital experiences that push the boundaries of design and technology.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Branding</a></li>
+            <li><a href="services.html">Cloud & DevOps</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@nexastudio.com"><i class="fas fa-envelope"></i> hello@nexastudio.com</a></li>
+            <li><a href="tel:+15551234567"><i class="fas fa-phone"></i> +1 (555) 123-4567</a></li>
+            <li><a href="#"><i class="fas fa-location-dot"></i> San Francisco, CA</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 NexaStudio. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/global.js"></script>
+</body>
+</html>
