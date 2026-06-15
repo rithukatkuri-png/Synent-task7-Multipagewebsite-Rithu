@@ -1,4 +1,4 @@
-# NexaStudio
+﻿# Aureon Studio
 
 > A premium multi-page website with glassmorphism UI, dark aesthetics, and advanced animations — built with pure HTML, CSS, and JavaScript.
 
@@ -6,7 +6,7 @@
 
 ## Overview
 
-NexaStudio is a fully responsive, four-page digital studio website. It uses a dark glassmorphism design language with neon accents, smooth scroll animations, custom cursor effects, and interactive micro-interactions throughout.
+Aureon Studio is a fully responsive, four-page digital studio website. It uses a dark glassmorphism design language with neon accents, smooth scroll animations, custom cursor effects, and interactive micro-interactions throughout.
 
 No frameworks. No build tools. Just clean, well-structured vanilla code.
 
